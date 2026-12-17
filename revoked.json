@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-17T09:35:26.194Z",
+  "entries": [
+    {
+      "hwidHash": "479097da453040b4c8da4c6860c409c73a59ca4db18c159a2b77702edf0a0a09",
+      "revokedAt": "2026-12-17T09:35:26.143Z",
+      "reason": "تم إيقاف هذه النسخة من البرنامج بسبب التأخر في الدفع. يرجى التواصل مع الدعم الفني لتسوية الحساب وإعادة التفعيل."
+    }
+  ],
+  "signature": "0RqPVboXw-RmQHOSbaL_B2BcT4HRtn2mMzPh6Hw1OR6CaFr3WZRluVeekWS6DW1QS8nL0IAHbKV2MDV_MUAAAg"
+}
